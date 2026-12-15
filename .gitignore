@@ -1,0 +1,7 @@
+# Notas de trabajo personales
+NOTAS_DEL_PROYECTO.md
+
+# Temporales de Power BI y Office
+*.tmp
+~$*
+.pbi/
