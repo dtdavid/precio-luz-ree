@@ -22,7 +22,7 @@ y muestra el precio de la luz para consumidores domésticos (tarifa regulada **P
    **los últimos 28 días, hoy y mañana** (REE publica el precio del día siguiente hacia las 20:30).
 4. Si Power BI pregunta cómo conectarse a la API, elige **Anónimo**: no hace falta registro ni clave.
 
-> Sin pulsar *Actualizar*, verás los datos guardados el día en que se subió el archivo.
+> Sin pulsar _Actualizar_, verás los datos guardados el día en que se subió el archivo.
 
 ## La API
 
@@ -103,3 +103,7 @@ Power BI Desktop · Power Query (M) · DAX · API REST (JSON)
 David Docampo · [GitHub](https://github.com/dtdavid)
 
 Datos: Red Eléctrica de España (REE). Proyecto personal sin relación con REE.
+
+## Licencia
+
+        MIT © 2026 David Docampo. Los datos son de Red Eléctrica de España y se rigen por sus condiciones.
