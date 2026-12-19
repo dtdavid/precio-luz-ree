@@ -106,4 +106,4 @@ Datos: Red Eléctrica de España (REE). Proyecto personal sin relación con REE.
 
 ## Licencia
 
-        MIT © 2026 David Docampo. Los datos son de Red Eléctrica de España y se rigen por sus condiciones.
+MIT © 2026 David Docampo. Los datos son de Red Eléctrica de España y se rigen por sus condiciones.
